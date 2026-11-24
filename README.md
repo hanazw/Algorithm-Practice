@@ -16,3 +16,4 @@ C++ solutions for interview and online assessment practice, organized by [NeetCo
 - [Encode and Decode String](https://neetcode.io/problems/string-encode-and-decode/question) ([cpp solution](solutions/arrays_&_hashing/encode-and-decode-string/solution.cpp))
 - [Products of Array Except Self](https://neetcode.io/problems/products-of-array-discluding-self/question) ([cpp solution](solutions/arrays_&_hashing/products-of-array-except-self/solution.cpp))
 - [Valid Sodoku](https://neetcode.io/problems/valid-sudoku/question) ([cpp solution](solutions/arrays_&_hashing/valid-sodoku/solution.cpp))
+- [Longest Consecutive Sequence](https://neetcode.io/problems/longest-consecutive-sequence/question) ([cpp solution](solutions/arrays_&_hashing/longest-consecutive-sequence/solution.cpp))
