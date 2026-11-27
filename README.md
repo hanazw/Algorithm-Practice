@@ -21,5 +21,6 @@ C++ solutions for interview and online assessment practice, organized by [NeetCo
 ### Two Pointers
 
 - [Valid Palindrome](https://neetcode.io/problems/is-palindrome/question) ([cpp solution](solutions/two-pointers/vaild-palindrome/solution.cpp))
-- [Two Integer Sum II](https://neetcode.io/problems/two-integer-sum-ii/question)
-- [3Sum](https://neetcode.io/problems/three-integer-sum/question)
+- [Two Integer Sum II](https://neetcode.io/problems/two-integer-sum-ii/question) ([cpp solution](solutions/two-pointers/two-integer-sum-ii/solution.cpp))
+- [3Sum](https://neetcode.io/problems/three-integer-sum/question) ([cpp solution](solutions/two-pointers/3-sum/solution.cpp))
+- [Container With Most Water](https://neetcode.io/problems/max-water-container/question)([cpp solution](solutions/two-pointers/container-with-most-water/solution.cpp))
