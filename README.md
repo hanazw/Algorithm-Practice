@@ -21,3 +21,5 @@ C++ solutions for interview and online assessment practice, organized by [NeetCo
 ### Two Pointers
 
 - [Valid Palindrome](https://neetcode.io/problems/is-palindrome/question) ([cpp solution](solutions/two-pointers/vaild-palindrome/solution.cpp))
+- [Two Integer Sum II](https://neetcode.io/problems/two-integer-sum-ii/question)
+- [3Sum](https://neetcode.io/problems/three-integer-sum/question)
