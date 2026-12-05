@@ -25,3 +25,7 @@ C++ solutions for interview and online assessment practice, organized by [NeetCo
 - [3Sum](https://neetcode.io/problems/three-integer-sum/question) ([cpp solution](solutions/two-pointers/3-sum/solution.cpp))
 - [Container With Most Water](https://neetcode.io/problems/max-water-container/question) ([cpp solution](solutions/two-pointers/container-with-most-water/solution.cpp))
 - [Trapping Rain Water](https://neetcode.io/problems/trapping-rain-water/question) ([cpp solution](solutions/two-pointers/trapping-rain-water/solution.cpp))
+
+### Sliding Window
+
+- [Best Time to Buy and Sell Stock](https://neetcode.io/problems/buy-and-sell-crypto/question)([cpp solution](solutions/sliding-window/best-time-to-buy-and-sell-stock/solution.cpp))
