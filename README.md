@@ -29,3 +29,4 @@ C++ solutions for interview and online assessment practice, organized by [NeetCo
 ### Sliding Window
 
 - [Best Time to Buy and Sell Stock](https://neetcode.io/problems/buy-and-sell-crypto/question)([cpp solution](solutions/sliding-window/best-time-to-buy-and-sell-stock/solution.cpp))
+- [Longest Substring Without Repeating Characters](https://neetcode.io/problems/longest-substring-without-duplicates/question)([cpp solution](solutions/sliding-window/longest-substring-without-repeating-characters/solution.cpp))
